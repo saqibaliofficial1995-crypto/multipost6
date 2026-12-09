@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "channel_num": 6,
+  "name": "Michaela McDermott",
+  "niche": "Heartwarming Family & Grandpa",
+  "voice": "Sulafat",
+  "gender": "Female",
+  "pitch": 1.01,
+  "tempo": 1.06,
+  "studio_eq": true,
+  "color": "&H0000D7FF&",
+  "color_name": "Warm Gold",
+  "font_size": 60,
+  "watermark": "@michaelamcdermott",
+  "original_audio_volume": 0.16,
+  "voiceover_volume": 1.28,
+  "style": "Read aloud in a warm, sweet, affectionate woman's voice with natural lively Shorts flow, sharing a touching family moment:"
+}
