@@ -14,5 +14,30 @@
   "watermark": "@michaelamcdermott",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a warm, sweet, affectionate woman's voice with natural lively Shorts flow, sharing a touching family moment:"
+  "style": "Read aloud in a warm, sweet, affectionate woman's voice with natural lively Shorts flow, sharing a touching family moment:",
+  "visual": {
+    "style_label": "Warm Serif Storytelling \u2022 Italic Phrase (Lower)",
+    "caption_mode": "italic_story",
+    "font_name": "Liberation Serif",
+    "font_size": 54,
+    "primary_color": "&H00E8F6FF&",
+    "highlight_color": "&H0000D7FF&",
+    "outline_color": "&H00141008&",
+    "bold": false,
+    "italic": true,
+    "border_style": 1,
+    "outline": 3,
+    "shadow": 4,
+    "alignment": 2,
+    "margin_v": 370,
+    "margin_lr": 95,
+    "text_case": "sentence",
+    "words_per_chunk": 5,
+    "max_chars": 34,
+    "watermark": "Michaela McDermott",
+    "wm_align": 8,
+    "wm_margin_v": 150,
+    "wm_margin_lr": 50,
+    "wm_size": 28
+  }
 }
